@@ -35,7 +35,7 @@ The project combines **Python, Data Analysis, Data Visualization, and Machine Le
 ## 📂 Project Structure
 
 ```text
-Temperature Trend Analysis & Forecasting/
+Temperature_Trend_Analysis_and_Forecasting/
 │
 ├── dashboards/
 │   ├── Country_wise_temperature_analysis.png
@@ -49,7 +49,11 @@ Temperature Trend Analysis & Forecasting/
 │   ├── Data_analysis.ipynb
 │   └── ml_models.ipynb
 │
-└── README.md
+├── sql/
+│
+├── .gitignore
+├── README.md
+└── requirements.txt
 ```
 
 ## 📊 Dataset Information
